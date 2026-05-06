@@ -20,8 +20,8 @@ This project also helped me practice working with arrays, random color generatio
 
 ## Links
 
-- **Live Site URL:** https://muskan-k-soni.github.io/Simon-Game/
-- **GitHub Repository:** https://github.com/Muskan-K-Soni/Simon-Game
+- **Live Site:** [Live Project Link](https://muskan-k-soni.github.io/Simon-Game/)
+- **GitHub Repository:** [GitHub Project Link](https://github.com/Muskan-K-Soni/Simon-Game)
 
 ---
 
